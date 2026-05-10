@@ -1,0 +1,287 @@
+h5{
+    background-color: rgb(250, 250, 174);
+}
+
+h2{
+   color: rgb(8, 149, 149); 
+}
+
+.one{
+    color:rgb(236, 173, 90)
+}
+
+.two{
+  
+    width: 300px;
+    color:rgb(81, 81, 185);
+    background-color: bisque;
+    margin: 50px;
+    border:3px solid rgb(219, 168, 219) ;
+    padding: 100px;
+    border-radius:55px ;
+    background-image: url(https://i.pinimg.com/736x/92/a5/e9/92a5e95a6e3341e309027f8a5bb3ea85.jpg);
+    background-size: 200px;
+    background-repeat: no-repeat;
+    background-position: center;
+      /* background: linear-gradient(red, yellow); */
+}
+
+body{
+ 
+    background-image: url(https://i.pinimg.com/736x/f2/af/51/f2af51e713e9571c07011a38c78f61e0.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-attachment: fixed;
+   background-size: contain;
+  
+    
+}
+.three{
+   max-width: 250px;
+   margin-left: 850px;
+   padding: 20px;
+   line-height: 35px;
+   border-left: 2px solid rgb(167, 52, 167);
+   border-right: 2px dotted violet;
+   border-top: 4px double rgb(129, 8, 129);
+   border-bottom: 6px groove rgb(209, 249, 149) ;
+   background: linear-gradient(rgb(171, 34, 130),rgb(66, 152, 66));
+   font-size: large;
+   color: snow;
+
+
+  
+} 
+
+
+
+.aa{
+      
+    display: inline-block;
+    background: linear-gradient(yellow,green);
+    width: 300px;
+    height: 250px;
+   
+
+
+border: 2px solid yellow;
+
+
+
+
+    
+}
+
+.bb{
+    display: inline-block;
+   background: linear-gradient(blue,pink);
+    width: 300px;
+    height: 250px;
+    border-radius: 250px;
+    
+}
+
+.cc{
+      display: inline-block;
+    background-color: rgb(243, 15, 243);
+    font-size: 50px;
+    color: aliceblue;
+
+}
+.dd{
+     
+    background-color: rgb(24, 240, 67);
+    font-size: 50px;
+    color: rgb(234, 239, 239);
+
+
+}
+
+.ee,.eee,.eeee,.eeeee,.eeeeee,.eeeeeee,.ff{
+    width: 100px;
+    height: 90px;
+    /* background-color: rgb(135, 51, 214); */
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5B_JpmD1-9NATw3yJjuNjWrSkj4DB6b5UDw&s);
+      background-position: center;
+margin: 10px;
+}
+.container{
+    width: 900px;
+    height: 350px;
+    background-color: rgb(101, 212, 41);
+    display: flex;
+    justify-content: end;
+    margin: 90px;
+}
+.container1{
+    width: 900px;
+    height: 350px;
+    background-color: rgb(101, 212, 41);
+    display: flex;
+    justify-content: center;
+    margin: 90px;
+}
+
+.container2{
+    width: 900px;
+    height: 350px;
+    background-color: rgb(101, 212, 41);
+    display: flex;
+   align-items: center;
+  margin: 90px;
+}
+
+
+.container3{
+    width: 900px;
+    height: 350px;
+    background-color: rgb(101, 212, 41);
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+    margin: 15px;
+}
+
+.container4{
+     width: 900px;
+    height: 350px;
+    background-color: rgb(101, 212, 41);
+    display: flex;
+    flex-direction: column;
+   align-items: end;
+     margin: 90px;
+}
+
+.container5{
+    width: 900px;
+    height: 350px;
+    background-color: rgb(101, 212, 41);
+    display: flex;
+   align-items: end;
+    margin: 90px;
+}
+
+.container6{
+     width: 900px;
+    height: 350px;
+    background-color: rgb(101, 212, 41);
+    display: flex;  
+    justify-content: end;  
+    margin: 90px;
+}
+
+/* align-self: flex-end */
+.fff{
+    width: 70px;
+    height: 40px;
+    /* background-color: rgb(135, 51, 214); */
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5B_JpmD1-9NATw3yJjuNjWrSkj4DB6b5UDw&s);
+    margin: 10px;
+    display: flex;
+    align-self: flex-end;
+
+
+}
+
+
+.container7{
+    width: 900px;
+    height: 350px;
+    background-color: rgb(101, 212, 41);
+    display: flex;  
+    justify-content: center;
+    align-items: center;  
+    flex-wrap: wrap;
+    margin: 90px;
+}
+
+.container8{
+     min-width: 500px;
+     height: 300px;
+    background-color: rgb(101, 212, 41);
+    display: flex;  
+    justify-content: space-between;  
+    margin: 90px;
+}
+.g{
+    background-color: cadetblue;
+    flex: 1;
+    padding: 20px;
+}
+.gg{
+    background-color: rgb(212, 222, 29);
+    flex: 2;
+     padding: 20px;
+
+   
+}
+.ggg{
+    background-color: rgb(214, 64, 192);
+    flex: 3;
+     padding: 20px;
+}
+
+.g1{
+    background-color: cadetblue;
+    flex: 1;
+    padding: 20px;
+    order: 2;
+}
+.gg1{
+    background-color: rgb(212, 222, 29);
+    flex: 2;
+     padding: 20px;
+     order: 3;
+
+   
+}
+.ggg1{
+    background-color: rgb(214, 64, 192);
+    flex: 3;
+     padding: 20px;
+     order: 1;
+}
+
+.container9{
+    display:flex;
+    margin-bottom: 20px;
+    
+}
+
+
+/* grid */
+
+.outerdiv{
+    background-color: rgb(65, 19, 52);
+    min-width: 400px;
+    min-height: 400px;
+    display: grid;
+   /* grid-template-columns:2fr 1fr  ; */
+   grid-template-columns:repeat(auto-fit,minmax(200px,1fr)) ;
+    gap: 10px;
+    padding: 20px;
+}
+.outerdiv p{
+    background-color: aqua;
+}
+.outerdiv1 h2{
+    background-color: rgb(197, 247, 48);
+     color: rgb(238, 53, 53);
+    
+     
+
+}
+
+.outerdiv1 {
+    background-color: rgb(151, 200, 246);
+     display: grid;
+     grid-template-columns:  repeat(3,1fr) ;
+      grid-template-rows:  repeat(3,1fr) ;
+     grid-auto-flow: column;
+
+   padding: 10px;
+     gap: 10px;
+
+   
+    
+}
